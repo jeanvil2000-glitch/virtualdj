@@ -1,0 +1,5 @@
+First Install ..
+
+then Copy Crack file To The Installation Directory Overwriting The Original File.
+
+Installation Directory By Default Is :  C:\Program Files\VirtualDJ
